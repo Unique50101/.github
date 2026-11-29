@@ -4,6 +4,12 @@ We build open-source tools for developers. Our projects help you run AI locally,
 
 [![Suggest an idea](https://raw.githubusercontent.com/Unique50101/.github/main/profile/suggest-idea.svg)](https://github.com/Unique50101/.github/issues/new) [![Explore repositories](https://raw.githubusercontent.com/Unique50101/.github/main/profile/repositories.svg)](https://github.com/orgs/Unique50101/repositories) [![uniquechat on PyPI](https://raw.githubusercontent.com/Unique50101/.github/main/profile/pypi.svg)](https://pypi.org/project/uniquechat/)
 
+## Try Unique Interface
+
+Open the advanced preview notebook to run a queued Python callback and an inline chat. [Developer guide](https://github.com/Unique50101/unique-interface/blob/feature/advanced-runtime/ADVANCED.md)
+
+[![Open in Colab](https://img.shields.io/badge/Colab-open-F9AB00)](https://colab.research.google.com/github/Unique50101/unique-interface/blob/00bad5fa41aeb51828a881c8ece528ededd52b90/examples/Advanced.ipynb) [![Open in Jupyter](https://img.shields.io/badge/Jupyter-open-F37626)](https://mybinder.org/v2/gh/Unique50101/unique-interface/00bad5fa41aeb51828a881c8ece528ededd52b90?urlpath=lab%2Ftree%2Fexamples%2FAdvanced.ipynb) [![Open in VS Code](https://img.shields.io/badge/VS_Code-open-007ACC)](https://vscode.dev/github/Unique50101/unique-interface/blob/00bad5fa41aeb51828a881c8ece528ededd52b90/examples/Advanced.ipynb)
+
 ## Our projects
 
 | Project | What you can do |
