@@ -8,6 +8,7 @@ We build open-source tools for developers. Our projects help you run AI locally,
 
 | Project | What you can do |
 | --- | --- |
+| [Depyore](https://github.com/Unique50101/depyore) | Rebuild older Python and Node.js environments and test whether a Python dependency update broke the project. |
 | [Notebook Doctor](https://github.com/Unique50101/notebookdoctor) | Diagnose Python notebooks and see cell-by-cell fixes. [Open the Colab demo](https://colab.research.google.com/github/Unique50101/notebookdoctor/blob/main/examples/NotebookDoctor.ipynb). |
 | [PromptSentinel](https://github.com/Unique50101/PromptSentinel) | Scan GitHub text for hidden prompt injection and flag workflows that pass untrusted event text into privileged agent jobs. |
 | [Redo](https://github.com/Unique50101/redo) | See which manual QA checks to repeat after a new push to a pull request. [Install the GitHub Action](https://github.com/marketplace/actions/redo-manual-qa). |
