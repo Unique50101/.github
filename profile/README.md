@@ -9,7 +9,6 @@ We build open-source tools for developers. Our projects help you run AI locally,
 | Project | What you can do |
 | --- | --- |
 | [PromptSentinel](https://github.com/Unique50101/PromptSentinel) | Scan GitHub text for hidden prompt injection and flag workflows that pass untrusted event text into privileged agent jobs. |
-
 | [Redo](https://github.com/Unique50101/redo) | See which manual QA checks to repeat after a new push to a pull request. [Install the GitHub Action](https://github.com/marketplace/actions/redo-manual-qa). |
 | [Unique Interface](https://github.com/Unique50101/unique-interface) | Turn a Python function into a shareable browser app. [Docs](https://uniqueopensources.web.app/docs/unique-interface) · [PyPI](https://pypi.org/project/unique-interface/) · [GitHub Packages](https://github.com/Unique50101/unique-interface/pkgs/container/unique-interface). |
 | [uniquechat](https://github.com/Unique50101/uniquechat) | Pick a Hugging Face model, attach a file, and chat locally. Once the model is downloaded, you can use it offline. |
