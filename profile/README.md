@@ -14,6 +14,7 @@ We build open-source tools for developers. Our projects help you run AI locally,
 | [SheetReview](https://github.com/Unique50101/unique-sheetreview) | Scan a CSV or Excel file for data-quality issues. Export a review copy that highlights the affected cells and suggests fixes. |
 | [Project Ready](https://github.com/Unique50101/project-ready) | Check a Node.js project for missing dependencies, incompatible Node versions, and missing environment variables before handing it to a teammate. |
 | [Commit Rally](https://github.com/Unique50101/commit-rally) | Turn your GitHub contributions into a racetrack, drive a lap, and challenge someone to beat your time. [Play a lap](https://unique50101.github.io/commit-rally/). |
+| [Traffic Dashboard](https://github.com/Unique50101/traffic-dashboard) | Archive GitHub traffic and show README-ready charts for views, unique visitors, full clones, and unique cloners. [See the sample dashboard](https://github.com/Unique50101/traffic-dashboard#traffic-dashboard). |
 | [Backport Revert Alert](https://github.com/Unique50101/backport-revert-alert) | When a pull request reverts a fix, see which release branches received it and which backport pull requests are still open. |
 
 ## See the projects in action
