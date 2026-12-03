@@ -20,6 +20,7 @@ We build open-source tools for developers. Our projects help you run AI locally,
 | [Commit Rally](https://github.com/Unique50101/commit-rally) | Turn your GitHub contributions into a racetrack, drive a lap, and challenge someone to beat your time. [Play a lap](https://unique50101.github.io/commit-rally/). |
 | [Traffic Dashboard](https://github.com/Unique50101/traffic-dashboard) | Archive GitHub traffic and show README-ready charts for views, unique visitors, full clones, and unique cloners. [See the sample dashboard](https://github.com/Unique50101/traffic-dashboard#traffic-dashboard). |
 | [Backport Revert Alert](https://github.com/Unique50101/backport-revert-alert) | When a pull request reverts a fix, see which release branches received it and which backport pull requests are still open. |
+| [PermissionProof](https://github.com/Unique50101/permissionproof) | Check whether the same permission rule holds in your frontend, API, and database. [Choose an install option](https://uniqueoss.com/#permissionproof-packages) · [Read the guide](https://github.com/Unique50101/permissionproof/blob/main/docs/guide.md). |
 
 ## See the projects in action
 
