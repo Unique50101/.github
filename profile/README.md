@@ -4,6 +4,12 @@ We build open-source tools for developers. Our projects help you run AI locally,
 
 [![Suggest an idea](https://raw.githubusercontent.com/Unique50101/.github/main/profile/suggest-idea.svg)](https://github.com/Unique50101/.github/issues/new) [![Explore repositories](https://raw.githubusercontent.com/Unique50101/.github/main/profile/repositories.svg)](https://github.com/orgs/Unique50101/repositories)
 
+## Try something in a few minutes
+
+- **Developing on Windows?** [Install Windows Setup Doctor](https://marketplace.visualstudio.com/items?itemName=uniqueoss.windowssetupdoctor) and compare the tools VS Code and PowerShell can see. [Share feedback](https://github.com/Unique50101/windowssetupdoctor/discussions/1).
+- **A notebook won't run?** [Try Notebook Doctor in Colab](https://colab.research.google.com/github/Unique50101/notebookdoctor/blob/main/examples/NotebookDoctor.ipynb) and see what to fix first.
+- **Want a quick game?** [Play Commit Rally](https://unique50101.github.io/commit-rally/) and share a lap.
+
 ## Our projects
 
 | Project | What you can do |
@@ -21,3 +27,6 @@ We build open-source tools for developers. Our projects help you run AI locally,
 | [Traffic Dashboard](https://github.com/Unique50101/traffic-dashboard) | Archive GitHub traffic and show README-ready charts for views, unique visitors, full clones, and unique cloners. [See the sample dashboard](https://github.com/Unique50101/traffic-dashboard#traffic-dashboard). |
 | [Backport Revert Alert](https://github.com/Unique50101/backport-revert-alert) | When a pull request reverts a fix, see which release branches received it and which backport pull requests are still open. |
 | [PermissionProof](https://github.com/Unique50101/permissionproof) | Check whether the same permission rule holds in your frontend, API, and database. [Choose an install option](https://uniqueoss.com/#permissionproof-packages) · [Read the guide](https://github.com/Unique50101/permissionproof/blob/main/docs/guide.md). |
+| [Windows Setup Doctor](https://github.com/Unique50101/windowssetupdoctor) | Diagnose Python, pip, Node and npm setup differences on Windows without changing your machine. [Download 1.0.0](https://github.com/Unique50101/windowssetupdoctor/releases/tag/v1.0.0). |
+| [MergeCrew](https://github.com/Unique50101/mergecrew) | Queue live coding-agent tasks in VS Code and review their proposed changes. [Setup guide](https://github.com/Unique50101/mergecrew#start-here-vs-code). |
+| [BranchState](https://github.com/Unique50101/branchstate) | Snapshot local app state and restore it into a separate writable environment. [Build from source](https://github.com/Unique50101/branchstate#quick-start). |
